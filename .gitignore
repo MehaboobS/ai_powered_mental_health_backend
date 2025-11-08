@@ -1,0 +1,110 @@
+# ==============================
+# 🧠 FASTAPI BACKEND .gitignore
+# ==============================
+
+# ---- Python & FastAPI ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+# ---- Virtual Environment ----
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ---- Environment Variables ----
+.env
+*.env
+.env.*
+.env.local
+
+# ---- IDE / Editor Config ----
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ---- Logs ----
+*.log
+logs/
+log.txt
+
+# ---- Bytecode & Cache ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache/
+*.pytest_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# ---- Migrations ----
+alembic.ini
+alembic/
+migrations/
+migrations/__pycache__/
+versions/
+
+# ---- OS Generated Files ----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---- Database Dumps ----
+*.sql
+*.dump
+*.backup
+
+# ---- Test / Build Artifacts ----
+dist/
+build/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# ---- Jupyter / Notebooks ----
+.ipynb_checkpoints/
+*.ipynb
+
+# ---- Docker ----
+docker-compose.override.yml
+.docker/
+Dockerfile~
+.dockerignore
+
+# ---- Local Data ----
+data/
+uploads/
+media/
+staticfiles/
+temp/
+tmp/
+
+# ---- Coverage / Reports ----
+htmlcov/
+.coverage
+.tox/
+.nox/
+pytest_cache/
+site/
+
+# ---- Node Modules (if frontend integrated) ----
+node_modules/
+
+# ---- Misc ----
+*.swp
+*.bak
+*.tmp
+*.orig
+*.rej
